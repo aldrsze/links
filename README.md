@@ -38,6 +38,10 @@ Repos worth finding again. Same grouping my GitHub lists used, minus the stars.
 
 **[wiki.archlinux.org](https://wiki.archlinux.org)** - provides comprehensive Arch Linux documentation and guides.
 
+## Android
+
+**[genymobile/scrcpy](https://github.com/genymobile/scrcpy)** - Display and control your android device with mouse and keyboard without the need for root access.
+
 ## Dotfiles
 
 **[twpayne/chezmoi](https://github.com/twpayne/chezmoi)** - manage dotfiles across machines safely.
