@@ -1,6 +1,6 @@
 # Links
 
-Repos worth finding again. Same grouping my GitHub lists used, minus the stars.
+Repos/Websites worth finding again.
 
 ## Cheatsheets
 
