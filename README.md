@@ -52,6 +52,8 @@ Repos worth finding again. Same grouping my GitHub lists used, minus the stars.
 
 **[awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)** - free software you can host yourself.
 
+**[landchad.net](https://landchad.net)** - provides guides for setting up personal websites, email and chat servers.
+
 ## Code Hosting
 
 **[github.com](https://github.com)** - hosted git repositories and collaboration tools.
