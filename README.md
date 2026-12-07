@@ -63,3 +63,7 @@ Repos worth finding again. Same grouping my GitHub lists used, minus the stars.
 ## Streaming services
 
 **[cinejoy.pk](https://cinejoy.pk)** - offers free streaming of movies and TV shows.
+
+## Editor themes
+
+**[hueflake.dev](https://hueflake.dev)** - lets you create custom editor and terminal themes in minutes.
