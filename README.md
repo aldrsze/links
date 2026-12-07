@@ -30,6 +30,8 @@ Repos worth finding again. Same grouping my GitHub lists used, minus the stars.
 
 ## Linux
 
+**[LukeSmithxyz/LARBS](https://github.com/LukeSmithxyz/LARBS)** - provides installation scripts for an Arch Linux meta-distribution, automating system setup.
+
 **[MindPatch/awesome-linux-minimalism](https://github.com/MindPatch/awesome-linux-minimalism)** - linux minimalism suggestions.
 
 **[alacritty/alacritty](https://github.com/alacritty/alacritty)** - cross-platform GPU terminal emulator.
