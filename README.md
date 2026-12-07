@@ -40,8 +40,6 @@ Repos worth finding again. Same grouping my GitHub lists used, minus the stars.
 
 **[wiki.archlinux.org](https://wiki.archlinux.org)** - provides comprehensive Arch Linux documentation and guides.
 
-**[https://github.com/LukeSmithxyz/LARBS](https://github.com/LukeSmithxyz/LARBS)** - LARBS is an efficient shell script that will install a fully-featured tiling window manager-based system on any Arch Linux-based system.
-
 ## Android
 
 **[genymobile/scrcpy](https://github.com/genymobile/scrcpy)** - Display and control your android device with mouse and keyboard without the need for root access.
