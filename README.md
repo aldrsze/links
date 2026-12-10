@@ -69,3 +69,7 @@ Repos/Websites worth finding again.
 ## Editor themes
 
 **[hueflake.dev](https://hueflake.dev)** - lets you create custom editor and terminal themes in minutes.
+
+## 3D platforms
+
+**[sketchfab.com](https://sketchfab.com)** - is a platform to publish, share, and discover 3D content on web, mobile, AR, and VR.
