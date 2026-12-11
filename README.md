@@ -73,3 +73,7 @@ Repos/Websites worth finding again.
 ## 3D platforms
 
 **[sketchfab.com](https://sketchfab.com)** - is a platform to publish, share, and discover 3D content on web, mobile, AR, and VR.
+
+## Games
+
+**[michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games)** - is a curated list of open-source games with available source code.
