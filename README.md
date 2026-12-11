@@ -77,3 +77,5 @@ Repos/Websites worth finding again.
 ## Games
 
 **[michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games)** - is a curated list of open-source games with available source code.
+
+**[bobeff/open-source-games](https://github.com/bobeff/open-source-games)** - is a curated list of open source games.
