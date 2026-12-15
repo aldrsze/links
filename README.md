@@ -79,3 +79,7 @@ Repos/Websites worth finding again.
 **[michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games)** - is a curated list of open-source games with available source code.
 
 **[bobeff/open-source-games](https://github.com/bobeff/open-source-games)** - is a curated list of open source games.
+
+## Research tools
+
+**[wellesu.com](https://www.wellesu.com)** - The goal of Sci-Hub is to provide free and unrestricted access to all scientific knowledge.
