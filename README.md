@@ -85,3 +85,7 @@ Repos/Websites worth finding again.
 ## Research tools
 
 **[wellesu.com](https://www.wellesu.com)** - The goal of Sci-Hub is to provide free and unrestricted access to all scientific knowledge.
+
+## Documentation
+
+**[docs.oracle.com](https://docs.oracle.com/en/java)** - provides comprehensive reference for Java language and standard libraries.
