@@ -12,6 +12,8 @@ Repos/Websites worth finding again.
 
 **[tldr-pages/tldr](https://github.com/tldr-pages/tldr)** - community cheatsheets for console commands.
 
+**[vimhelp.org](https://vimhelp.org)** - provides up-to-date Vim help pages for reference.
+
 **[wotaku.wiki](https://wotaku.wiki)** - resources for anime, manga, novels, and tokusatsu.
 
 ## CLI tools
