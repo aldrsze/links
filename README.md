@@ -84,6 +84,8 @@ Repos/Websites worth finding again.
 
 ## Research tools
 
+**[Moh4696/300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites)** - is a curated list of 300 free websites across 19 categories with brief reviews.
+
 **[wellesu.com](https://www.wellesu.com)** - The goal of Sci-Hub is to provide free and unrestricted access to all scientific knowledge.
 
 ## Documentation
